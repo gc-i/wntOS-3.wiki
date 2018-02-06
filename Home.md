@@ -23,7 +23,7 @@ Please submit bugs, errors or glitches on the "Issues" tab of this project.
 #### Contents
 
 * [[Installation / Setup|Install]]
-* [[User Guide|UserGuide]]
-* [[TODO|Todo]]
+* [User Guide](https://github.com/gc-i/wntOS/wiki/UserGuide)
+* [TODO](https://github.com/gc-i/wntOS/wiki/Todo)
 * [[Changes|Changes]]
 * [[QGIS3 Port|QGIS3Port]]
